@@ -1,0 +1,12 @@
+jupyter
+notebook
+ipykernel
+numpy
+pandas
+matplotlib
+seaborn
+kagglehub
+scikit-learn
+Flask
+gunicorn
+scipy
